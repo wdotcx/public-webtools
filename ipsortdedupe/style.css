@@ -29,6 +29,7 @@ textarea {
     width: calc(100% - 20px);
     padding: 10px;
     font-size: 14px;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
     border: 2px solid #ccc;
     border-radius: 5px;
     box-shadow: 0 2px 5px rgba(0,0,0,0.1);
@@ -75,6 +76,8 @@ button:hover {
     min-height: 50px;
     word-wrap: break-word;
     text-align: left;
+    white-space: pre-wrap;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
 }
 
 div {
